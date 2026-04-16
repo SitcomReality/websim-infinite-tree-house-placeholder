@@ -1,28 +1,14 @@
-:root{
-  --bg:#f5f3ef;
-  --ground:#e8e2d6;
-  --accent:#6b8e23;
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #050505;
+  font-family: sans-serif;
 }
-html,body{
-  height:100%;
-  margin:0;
-  background:var(--bg);
-}
-canvas{
-  width:100vw;
-  height:100vh;
-  display:block;
-  touch-action:none;
-  background: linear-gradient(#f7fbf6 0%, #eaf3e6 60%, var(--ground) 100%);
-}
-.hint{
-  position:fixed;
-  left:12px;
-  bottom:12px;
-  font-family:system-ui,Arial,Helvetica,sans-serif;
-  font-size:13px;
-  background:rgba(255,255,255,0.85);
-  padding:8px 10px;
-  border-radius:8px;
-  box-shadow:0 2px 8px rgba(0,0,0,0.08);
+
+#c {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  touch-action: none;
 }
